@@ -26,7 +26,7 @@ function HeaderBanner() {
         
         <div className="banner-text">
           <h1 className="banner-title">
-            <span className="title-main">Movie Review</span>
+            <span className="title-main">Chetan's Movie Review</span>
             <span className="title-sub">Platform</span>
           </h1>
           <p className="banner-subtitle">
